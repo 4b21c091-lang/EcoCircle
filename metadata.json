@@ -1,0 +1,7 @@
+{
+  "name": "EcoCircle - 智慧回收獎勵平台",
+  "description": "結合 AI 瓶身辨識與通路點數系統的創新平台，旨在激勵大眾參與環保回收。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
